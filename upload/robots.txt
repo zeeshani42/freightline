@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://freightline-six.vercel.app/sitemap.xml
